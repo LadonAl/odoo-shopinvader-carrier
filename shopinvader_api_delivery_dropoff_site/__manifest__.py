@@ -11,7 +11,7 @@
     "author": "Akretion, ACSONE SA/NV, Shopinvader",
     "development_status": "Alpha",
     "license": "AGPL-3",
-    "installable": True,
+    "installable": False,
     "depends": [
         "shopinvader_api_delivery_carrier",
         "delivery_dropoff_site",

@@ -12,7 +12,7 @@
     "author": "Akretion, Acsone SA/NV,Shopinvader",
     "development_status": "Alpha",
     "license": "AGPL-3",
-    "installable": True,
+    "installable": False,
     "external_dependencies": {
         "python": [
             "fastapi",
